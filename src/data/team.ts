@@ -10,7 +10,7 @@ export const coreTeam = [
     name: "Yashaswi Bharadwaj",
     role: "PRESIDENT",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421693/yashaswi-bharadwaj.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797441582/yashaswi-bharadwaj.jpg",
   },
 
   {
@@ -38,7 +38,7 @@ export const coreTeam = [
     name: "Shreepadma Munishwar",
     role: "TREASURER",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421691/shreepadma-munishwar.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797441582/shreepadma-munishwar.jpg",
   },
 
   {
@@ -190,7 +190,7 @@ export const annualTeam = {
     {
       name: "Dashmeet Singh Suri",
       role: "Social Media Head",
-      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422769/dashmeet-singh-suri.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797441582/dashmeet-singh-suri.jpg",
     },
 
     {

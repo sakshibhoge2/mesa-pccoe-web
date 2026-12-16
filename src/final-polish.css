@@ -1647,19 +1647,6 @@ img {
     #f1f1ee;
 }
 
-.annual-member-photo--dashmeet {
-  overflow: hidden;
-}
-
-.annual-member-photo--dashmeet img {
-  transform: scale(0.88);
-  transform-origin: center top;
-}
-
-.media-slot.annual-member-photo--dashmeet:hover > img {
-  transform: scale(0.91);
-}
-
 .annual-member-copy {
   padding:
     18px
