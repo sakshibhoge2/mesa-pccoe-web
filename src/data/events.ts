@@ -75,7 +75,7 @@ export const events: MesaEvent[] = [
       "UNMILAN",
 
     date:
-      "Will be announce soon",
+      "Will be announced soon",
 
     location:
       "PCCOE",
@@ -102,7 +102,7 @@ export const events: MesaEvent[] = [
       "SPORTS",
 
     date:
-      "Will be announce soon",
+      "Will be announced soon",
 
     location:
       "PCCOE",
@@ -129,7 +129,7 @@ export const events: MesaEvent[] = [
       "COMPANY TALK / WORKSHOP",
 
     date:
-      "Will be announce soon",
+      "Will be announced soon",
 
     location:
       "PCCOE",
