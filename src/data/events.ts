@@ -57,10 +57,10 @@ export const events: MesaEvent[] = [
       "A technical festival bringing together innovation, engineering, creativity and practical problem-solving.",
 
     image:
-      "/assets/events/upcoming/tech-fest.jpeg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797418677/tech-fest_1.jpg",
 
     status:
-      "upcoming",
+      "past",
 
     registrationUrl:
       "https://galaxia-lac.vercel.app/?",
@@ -75,7 +75,7 @@ export const events: MesaEvent[] = [
       "UNMILAN",
 
     date:
-      "19th October 2026",
+      "Will be announce soon",
 
     location:
       "PCCOE",
@@ -87,7 +87,7 @@ export const events: MesaEvent[] = [
       "A motivating session by inspiring women.",
 
     image:
-      "/assets/events/upcoming/upcoming-03.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797418679/upcoming-03.png",
 
     status:
       "upcoming",
@@ -102,7 +102,7 @@ export const events: MesaEvent[] = [
       "SPORTS",
 
     date:
-      "Last week of October 2026",
+      "Will be announce soon",
 
     location:
       "PCCOE",
@@ -114,7 +114,7 @@ export const events: MesaEvent[] = [
       "A series of sporting activities encouraging teamwork, participation, fitness and healthy competition among students.",
 
     image:
-      "/assets/events/upcoming/sports-fest.jpeg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797418677/sports-fest.jpg",
 
     status:
       "upcoming",
@@ -129,7 +129,7 @@ export const events: MesaEvent[] = [
       "COMPANY TALK / WORKSHOP",
 
     date:
-      "Last week of October 2026",
+      "Will be announce soon",
 
     location:
       "PCCOE",
@@ -532,7 +532,7 @@ export const legacyEvents: LegacyEvent[] = [
       "PCCOE CHAMPIONS",
 
     image:
-      "/assets/events/legacy/pccoe-champions.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1790509650/champions.png",
   },
 
 
@@ -544,7 +544,7 @@ export const legacyEvents: LegacyEvent[] = [
       "ADHYAY",
 
     image:
-      "/assets/events/legacy/adhyay.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797425031/adhyay.jpg",
   },
 
 
@@ -556,7 +556,7 @@ export const legacyEvents: LegacyEvent[] = [
       "UNMILAN",
 
     image:
-      "/assets/events/legacy/unmilan.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797425030/unmilan.jpg",
   },
 
 
@@ -568,7 +568,7 @@ export const legacyEvents: LegacyEvent[] = [
       "TECH FEST",
 
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790512191/techfest.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1790512191/techfest.jpg",
   },
 
 
@@ -580,7 +580,7 @@ export const legacyEvents: LegacyEvent[] = [
       "AUTO EXPO",
 
     image:
-      "/assets/events/legacy/auto-expo.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1790509646/auto-expo.jpg",
   },
 
 
@@ -592,7 +592,7 @@ export const legacyEvents: LegacyEvent[] = [
       "SPORTS",
 
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509647/mesa-04.webp",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1790509647/mesa-04.webp",
   },
 
 ];

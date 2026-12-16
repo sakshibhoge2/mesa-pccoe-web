@@ -1628,6 +1628,9 @@ svg {
 
 .annual-member-photo
 img {
+  display:
+    block;
+
   width:
     100%;
 
@@ -1635,13 +1638,26 @@ img {
     100%;
 
   object-fit:
-    contain !important;
+    cover !important;
 
   object-position:
-    center bottom;
+    center top !important;
 
   background:
     #f1f1ee;
+}
+
+.annual-member-photo--dashmeet {
+  overflow: hidden;
+}
+
+.annual-member-photo--dashmeet img {
+  transform: scale(0.88);
+  transform-origin: center top;
+}
+
+.media-slot.annual-member-photo--dashmeet:hover > img {
+  transform: scale(0.91);
 }
 
 .annual-member-copy {

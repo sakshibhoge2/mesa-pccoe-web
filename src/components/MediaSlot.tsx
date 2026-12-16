@@ -13,6 +13,8 @@ type Props = {
   alt: string;
   label?: string;
   className?: string;
+  loading?: "eager" | "lazy";
+  decoding?: "async" | "sync" | "auto";
 };
 
 
@@ -21,6 +23,8 @@ function MediaSlot({
   alt,
   label = "ADD PHOTO",
   className = "",
+  loading,
+  decoding,
 }: Props) {
 
   const [
@@ -46,6 +50,8 @@ function MediaSlot({
         <img
           src={src}
           alt={alt}
+          loading={loading}
+          decoding={decoding}
           onError={() =>
             setFailed(true)
           }

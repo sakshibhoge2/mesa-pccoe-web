@@ -10,77 +10,77 @@ export const coreTeam = [
     name: "Yashaswi Bharadwaj",
     role: "PRESIDENT",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509548/yashaswi-bharadwaj-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421693/yashaswi-bharadwaj.jpg",
   },
 
   {
     name: "Ajinkya Jagtap",
     role: "VICE PRESIDENT",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509548/ajinkya-jagtap-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421695/ajinkya-jagtap.jpg",
   },
 
   {
     name: "Misbah Ahmed",
     role: "LADIES REPRESENTATIVE",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509551/misbah-ahmed-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421697/misbah-ahmed.jpg",
   },
 
   {
     name: "Samidha Gaikwad",
     role: "SECRETARY",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509552/samidha-gaikwad-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421690/samidha-gaikwad.jpg",
   },
 
   {
     name: "Shreepadma Munishwar",
     role: "TREASURER",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509548/shreepadma-munishwar-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421691/shreepadma-munishwar.jpg",
   },
 
   {
     name: "Sharvil Adavale",
     role: "HRM",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509550/sharvil-adavale-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421689/sharvil-adavale.jpg",
   },
 
   {
     name: "Netraja Patil",
     role: "MARKETING AND SPONSORSHIP HEAD",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509550/netraja-patil-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421689/netraja-patil.jpg",
   },
 
   {
     name: "Atharv Patil",
     role: "SOCIAL MEDIA HEAD",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509551/atharv-patil-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421689/atharv-patil.jpg",
   },
 
   {
     name: "Ashutosh Nirmal",
     role: "SENIOR EDITOR",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509551/ashutosh-nirmal-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421689/ashutosh-nirmal.jpg",
   },
 
   {
     name: "Vedant Kinikar",
     role: "EVENT MANAGEMENT HEAD",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509548/vedant-kinikar-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421693/vedant-kinikar.jpg",
   },
 
   {
     name: "Sakshi Bhoge",
     role: "WEB DEVELOPMENT HEAD",
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509549/sakshi-bhoge-compresso.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797421467/sakshi-bhoge.jpg",
   },
 ];
 
@@ -89,21 +89,23 @@ export const teams = [
     title: "EVENT MANAGEMENT",
 
     members: [
-      "Aaditya Suryawanshi",
-      "Pachangane Dhanaji ",
-      "Radha Kothavale",
-      "Sandesh Kasar ",
-      "Sujit Bhosale ",
-      "Pratik Zadge ",
-      "Yug Saraswat ",
-      "Ruturaj Pawar ",
+      "Aaditya Manoj Suryawanshi",
+      "Pachangane Shubham Dhanaji",
+      "Radha Kaushal Kothavale",
+      "Sujit Sambhaji Bhosale",
+      "Pratik Zadge",
+      "Yug Saraswat",
+      "Ruturaj Sandeep Pawar",
       "Mrunal Chaudhari",
-      "Rasika Arote",
-      "Viraj Khalkar ",
-      "Sakshi Ganjkar",
-      "Tanay Upare ",
-      "Ritesh Kulkarni",
-      "Vaishnavi Bhanji",
+      "Rasika Ashok Arote",
+      "Viraj Arun Khalkar",
+      "Sakshi Shankar Ganjkar",
+      "Tanay Upare",
+      "Ritesh R Kulkarni",
+      "Vaishnavi Shivnath Bhanji",
+      "Vedant Sonawane",
+      "Darshan Sonawane",
+      "Tanishq Bobate",
     ],
   },
 
@@ -111,13 +113,18 @@ export const teams = [
     title: "MARKETING AND SPONSORSHIP",
 
     members: [
-      "Sparsh Gajbhiye ",
-      "Avani Lakhdive ",
-      "Yash Patil ",
+      "Sparsh Ashok Gajbhiye",
+      "Saksham Alandkar",
+      "Kaustubh kathale",
+      "Yash Shivaji Patil",
+      "Ayush chavan",
       "Atharva Gawand",
-      "Parth Patil",
-      "Sahil Mohod",
+      "Parth Dilip Patil",
+      "Sahil Abhay Mohod",
+      "Shruti Kate",
+      "Atib Inamdar",
       "Mayank Mourya",
+      "Harshwardhan Kadam",
     ],
   },
 
@@ -125,12 +132,13 @@ export const teams = [
     title: "SOCIAL MEDIA",
 
     members: [
-      "Arnav Salunke",
-      "Jayesh Warpe",
+      "Arnav Umakant Salunke",
+      "Jayesh Babasaheb Warpe",
       "Amey Jadhav",
       "Aneesh Nimkande",
       "Samarth Pendkar",
       "Kunal Khandave",
+      "Prem Punjabi",
     ],
   },
 
@@ -138,8 +146,9 @@ export const teams = [
     title: "WEB DEVELOPMENT",
 
     members: [
+      "Yugaank Patil",
       "Harshvardhan Desai",
-      "Yugaank Patil ",
+      "Rushikesh Payghan",
     ],
   },
 ];
@@ -151,55 +160,55 @@ export const annualTeam = {
     {
       name: "Ashay Jambhorkar",
       role: "President",
-      image: "/assets/team/past/ashay-jambhorkar.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422767/ashay-jambhorkar.webp",
     },
 
     {
       name: "Aditya Patil",
       role: "Vice-President",
-      image: "/assets/team/past/aditya-patil.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422766/aditya-patil.webp",
     },
 
     {
       name: "Simran Dandage",
       role: "Female Representative",
-      image: "/assets/team/past/simran-dandage.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422775/simran-dandage.webp",
     },
 
     {
       name: "Fahad Devnikar",
       role: "HRM",
-      image: "/assets/team/past/fahad-devnikar.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422771/fahad-devnikar.webp",
     },
 
     {
       name: "Abhishek Wangare",
       role: "Treasurer",
-      image: "/assets/team/past/abhishek-wangare.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422765/abhishek-wangare.webp",
     },
 
     {
       name: "Dashmeet Singh Suri",
       role: "Social Media Head",
-      image: "/assets/team/past/dashmeet-singh-suri.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422769/dashmeet-singh-suri.jpg",
     },
 
     {
       name: "Rugved Chemate",
       role: "Event Management Head",
-      image: "/assets/team/past/rugved-chemate.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422774/rugved-chemate.webp",
     },
 
     {
       name: "Ranjeetsingh Suryavanshi",
       role: "Marketing Head",
-      image: "/assets/team/past/ranjeetsingh-suryavanshi.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422773/ranjeetsingh-suryavanshi.webp",
     },
 
     {
       name: "Karan Kale",
       role: "Senior Editor",
-      image: "/assets/team/past/karan-kale.jpg",
+      image: "https://res.cloudinary.com/dejkj4mzq/image/upload/c_limit,w_800,f_auto,q_auto/v1797422772/karan-kale.webp",
     },
   ],
 };

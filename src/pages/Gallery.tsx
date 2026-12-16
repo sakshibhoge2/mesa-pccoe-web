@@ -9,41 +9,57 @@ import {
   useState,
 } from "react";
 
+import {
+  useSearchParams,
+} from "react-router-dom";
+
 import MediaSlot from "../components/MediaSlot";
 import ScrollReveal from "../components/ScrollReveal";
 
 import {
+  galleryEvents,
   galleryImages,
+  type GalleryEventSlug,
 } from "../data/gallery";
 
 
-const categories = [
-  "ALL",
-  "EVENTS",
-  "WORKSHOPS",
-  "COMPETITIONS",
-  "TEAM",
+type GalleryFilter = GalleryEventSlug | "all";
+
+const filters: Array<{
+  slug: GalleryFilter;
+  title: string;
+}> = [
+  {
+    slug: "all",
+    title: "ALL",
+  },
+  ...galleryEvents,
 ];
 
 
 function Gallery() {
 
   const [
-    activeCategory,
-    setActiveCategory,
-  ] = useState("ALL");
+    searchParams,
+    setSearchParams,
+  ] = useSearchParams();
+
+  const eventParam =
+    searchParams.get("event");
+
+  const activeEvent: GalleryFilter =
+    galleryEvents.some(
+      (event) => event.slug === eventParam
+    )
+      ? (eventParam as GalleryEventSlug)
+      : "all";
 
 
   const filteredImages =
-    activeCategory === "ALL"
+    activeEvent === "all"
       ? galleryImages
       : galleryImages.filter(
-          (image) =>
-            image.src
-              .toLowerCase()
-              .includes(
-                `/gallery/${activeCategory.toLowerCase()}/`
-              )
+          (image) => image.eventSlug === activeEvent
         );
 
 
@@ -51,6 +67,11 @@ function Gallery() {
     lightboxIndex,
     setLightboxIndex,
   ] = useState<number | null>(null);
+
+
+  useEffect(() => {
+    setLightboxIndex(null);
+  }, [activeEvent]);
 
 
   const lightboxOpen =
@@ -193,17 +214,24 @@ function Gallery() {
   ]);
 
 
-  function changeCategory(
-    category: string
+  function changeEvent(
+    slug: GalleryFilter
   ) {
-
-    setActiveCategory(
-      category
-    );
 
     setLightboxIndex(
       null
     );
+
+    const nextSearchParams =
+      new URLSearchParams(searchParams);
+
+    if (slug === "all") {
+      nextSearchParams.delete("event");
+    } else {
+      nextSearchParams.set("event", slug);
+    }
+
+    setSearchParams(nextSearchParams);
 
   }
 
@@ -251,36 +279,36 @@ function Gallery() {
 
           <div className="gallery-filter-row">
 
-            {categories.map(
+            {filters.map(
               (
-                category
+                filter
               ) => (
 
                 <button
 
                   key={
-                    category
+                    filter.slug
                   }
 
                   type="button"
 
                   className={
-                    activeCategory ===
-                    category
+                    activeEvent ===
+                    filter.slug
                       ? "active"
                       : ""
                   }
 
                   onClick={() =>
-                    changeCategory(
-                      category
+                    changeEvent(
+                      filter.slug
                     )
                   }
 
                 >
 
                   {
-                    category
+                    filter.title
                   }
 
                 </button>
@@ -371,6 +399,8 @@ function Gallery() {
                     label={`MESA ${
                       index + 1
                     }`}
+                    loading={index < 2 ? "eager" : "lazy"}
+                    decoding="async"
 
                   />
 

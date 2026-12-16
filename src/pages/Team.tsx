@@ -365,7 +365,11 @@ function Team() {
                       label={
                         member.role
                       }
-                      className="annual-member-photo"
+                      className={
+                        member.name === "Dashmeet Singh Suri"
+                          ? "annual-member-photo annual-member-photo--dashmeet"
+                          : "annual-member-photo"
+                      }
                     />
 
                     <div className="annual-member-copy">

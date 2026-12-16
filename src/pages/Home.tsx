@@ -23,7 +23,7 @@ import {
 
 
 const MESA_LOGO =
-  "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509612/mesa-logo.png";
+  "https://res.cloudinary.com/dejkj4mzq/image/upload/f_auto,q_auto/v1790509612/mesa-logo.png";
 
 
 function Home() {

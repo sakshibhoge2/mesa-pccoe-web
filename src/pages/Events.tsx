@@ -16,6 +16,10 @@ import {
 
 } from "react";
 
+import {
+  useNavigate,
+} from "react-router-dom";
+
 
 
 import MediaSlot from "../components/MediaSlot";
@@ -36,6 +40,10 @@ import {
 
 } from "../data/events";
 
+import type {
+  GalleryEventSlug,
+} from "../data/gallery";
+
 
 
 
@@ -50,7 +58,22 @@ type EventStatus =
 
 
 
+const galleryEventSlugById: Record<
+  string,
+  GalleryEventSlug | undefined
+> = {
+  "past-00": "teachers-day",
+  "past-01": "mesa-induction",
+  "past-02": "ganpati-workshop",
+  "past-08": "teachers-day",
+  "past-09": "mesa-induction",
+  "event-04": "galaxia",
+};
+
+
 function Events() {
+
+  const navigate = useNavigate();
 
 
 
@@ -744,6 +767,26 @@ function Events() {
 
                           )
 
+                        }
+
+
+                        {
+                          activeTab === "past" &&
+                          galleryEventSlugById[event.id] && (
+                            <button
+                              type="button"
+                              className="register-event-button"
+                              onClick={() => {
+                                const eventSlug = galleryEventSlugById[event.id];
+
+                                if (eventSlug) {
+                                  navigate(`/gallery?event=${eventSlug}`);
+                                }
+                              }}
+                            >
+                              VIEW GALLERY
+                            </button>
+                          )
                         }
 
 
