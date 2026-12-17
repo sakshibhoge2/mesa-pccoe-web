@@ -246,7 +246,7 @@ function Navbar({ activePage }: Props = {}) {
           }
         >
           <img
-            src="/assets/brand/mesa-logo.png"
+            src="/assets/brand/mesa-logo.webp"
             alt="MESA PCCOE"
           />
 

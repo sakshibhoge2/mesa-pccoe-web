@@ -83,7 +83,7 @@ function Footer() {
           <div className="mesa-footer-v2-brand">
 
             <img
-              src="/assets/brand/mesa-logo.png"
+              src="/assets/brand/mesa-logo.webp"
               alt="MESA PCCOE"
             />
 
@@ -162,7 +162,7 @@ function Footer() {
             <div className="mesa-footer-v2-mobile-mark">
 
               <img
-                src="/assets/brand/mesa-logo.png"
+                src="/assets/brand/mesa-logo.webp"
                 alt="MESA"
               />
 

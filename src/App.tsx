@@ -49,7 +49,7 @@ function App() {
     return (
 
       <LoadingScreen
-        duration={3200}
+        duration={1200}
         onComplete={
           finishLoading
         }

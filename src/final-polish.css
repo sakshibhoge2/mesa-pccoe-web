@@ -56,21 +56,6 @@ body {
 
 /* SLOW AUTOMATIC MOVEMENT */
 
-@keyframes mesaBlueprintDrift {0% {
-    background-position:
-      48.5% 49%;
-  }
-
-50% {
-    background-position:
-      51.5% 50.5%;
-  }
-
-100% {
-    background-position:
-      49% 52%;
-  }}
-
 /* ============================================================
    TRANSPARENT SECTIONS SO CAD CAN BE SEEN
 ============================================================ */
@@ -79,23 +64,13 @@ body {
 
 .mesa-is-section,
 
-.home-photo-showcase,
-
 .home-events,
 
 .about-leaders-hero,
 
-.about-pillars,
-
 .vision-machine-section,
 
-.vision-mission-final,
-
 .faculty-guidance,
-
-.faculty-guidance-final,
-
-.about-champions,
 
 .team-premium-hero,
 
@@ -110,10 +85,6 @@ body {
 .compact-event-tabs,
 
 .compact-events-list,
-
-.events-compact-header,
-
-.events-final-list,
 
 .gallery-compact-header,
 
@@ -132,19 +103,9 @@ body {
 
 .paper-intro::before,
 
-.home-photo-showcase::before,
-
 .home-events::before,
 
 .about-leaders-hero::before,
-
-.about-pillars::before,
-
-.vision-mission-final::before,
-
-.faculty-guidance-final::before,
-
-.events-final-list::before,
 
 .gallery-page-section::before,
 
@@ -1119,9 +1080,6 @@ button,
 .student-manifesto
 small,
 
-.champion-trigger-small
-span,
-
 .cinematic-controls
 span,
 
@@ -1149,8 +1107,6 @@ article,
 
 .faculty-grid
 article,
-
-.about-champions-grid,
 
 .core-team-grid
 article,
@@ -1700,8 +1656,6 @@ h3 {
    GALLERY LIGHTBOX
 ============================================================ */
 
-.gallery-final-item,
-
 .gallery-page-item {
   cursor:
     zoom-in;
@@ -1950,166 +1904,6 @@ strong {
    FOOTER
 ============================================================ */
 
-.mesa-footer,
-
-.final-footer {
-  position:
-    relative;
-
-  overflow:
-    hidden;
-
-  border-top:
-    1px solid
-    rgba(
-      242,
-      169,
-      0,
-      0.24
-    )
-    !important;
-
-  background:
-    linear-gradient(
-      120deg,
-      rgba(
-        2,
-        5,
-        7,
-        0.97
-      ),
-      rgba(
-        6,
-        10,
-        13,
-        0.97
-      )
-    )
-    !important;
-}
-
-.mesa-footer::before,
-
-.final-footer::before {
-  content:
-    "";
-
-  position:
-    absolute;
-
-  left:
-    6%;
-
-  right:
-    6%;
-
-  top:
-    0;
-
-  height:
-    1px;
-
-  background:
-    linear-gradient(
-      90deg,
-      transparent,
-      var(
-        --orange
-      ),
-      transparent
-    );
-
-  opacity:
-    0.75;
-}
-
-.mesa-footer-brand
-strong,
-
-.footer-brand
-strong {
-  color:
-    #fff;
-
-  font-size:
-    21px !important;
-}
-
-.mesa-footer-brand
-span,
-
-.footer-brand
-span {
-  color:
-    rgba(
-      255,
-      255,
-      255,
-      0.72
-    )
-    !important;
-
-  font-size:
-    12px !important;
-
-  opacity:
-    1 !important;
-}
-
-.mesa-footer-nav
-a,
-
-.footer-links
-a {
-  color:
-    rgba(
-      255,
-      255,
-      255,
-      0.75
-    )
-    !important;
-
-  font-size:
-    12px !important;
-
-  font-weight:
-    700;
-}
-
-.mesa-footer-nav
-a:hover,
-
-.footer-links
-a:hover {
-  color:
-    var(
-      --orange
-    )
-    !important;
-}
-
-.mesa-footer-bottom
-span,
-
-.footer-bottom
-span {
-  color:
-    rgba(
-      255,
-      255,
-      255,
-      0.6
-    )
-    !important;
-
-  font-size:
-    11px !important;
-
-  opacity:
-    1 !important;
-}
-
 /* ============================================================
    LIGHT MODE
 ============================================================ */
@@ -2125,9 +1919,6 @@ html:not(.dark)
 
 html:not(.dark)
 .faculty-grid article,
-
-html:not(.dark)
-.about-champions-grid,
 
 html:not(.dark)
 .core-team-grid article,
@@ -2546,7 +2337,7 @@ inset: -70px !important;
 z-index: 0 !important;
 pointer-events: none !important;
 background-image: url(
-      "/assets/backgrounds/light-blueprint.jpg"
+      "/assets/backgrounds/light-blueprint.webp"
     );
 background-size: cover !important;
 background-repeat: no-repeat !important;
@@ -2572,7 +2363,7 @@ animation: none !important;}
 
 /* DARK MODE */
 
-html.dark body::before {background-image: url("/assets/backgrounds/dark-blueprint.jpg") !important;
+html.dark body::before {background-image: url("/assets/backgrounds/dark-blueprint.webp") !important;
 opacity: 0.52 !important;
 filter: brightness(1.45)
     contrast(1.08) !important;}
@@ -2580,9 +2371,6 @@ filter: brightness(1.45)
 /* LIGHT MODE */
 
 /* REMOVE OLD STATIC BG */
-
-.engineering-background,
-.engineering-background__image {display: none !important;}
 
 /* REMOVE OLD GHOST CIRCLE */
 
@@ -2643,7 +2431,7 @@ color: #101318 !important;}
 
 /* LIGHT BLUEPRINT — VERY FAINT */
 
-html:not(.dark) body::before {background-image: url("/assets/backgrounds/light-blueprint.jpg") !important;
+html:not(.dark) body::before {background-image: url("/assets/backgrounds/light-blueprint.webp") !important;
 opacity: 0.4 !important;
 filter: brightness(1.4)
     contrast(0.55) !important;}
@@ -2723,20 +2511,6 @@ html:not(.dark)
      KEEP IT LOW + RIGHT
      ========================= */
 
-.champion-trigger {
-    right: 12px !important;
-    left: auto !important;
-
-    bottom: 48px !important;
-
-    width: min(
-      215px,
-      calc(100vw - 24px)
-    );
-
-    z-index: 30;
-  }
-
 /* =========================
      VIDEO CONTROLS
      DON'T HIT NAVBAR
@@ -2758,8 +2532,7 @@ html:not(.dark)
      CURRENT TEAM — TWO CARDS PER ROW
   ===================================================== */
 
-.core-team-grid,
-  .core-team-grid-flexible {
+.core-team-grid {
     display:
       grid
       !important;
@@ -2776,8 +2549,7 @@ html:not(.dark)
       !important;
   }
 
-.core-team-grid article,
-  .core-team-grid-flexible article {
+.core-team-grid article {
     min-width:
       0
       !important;
@@ -2791,8 +2563,7 @@ html:not(.dark)
       !important;
   }
 
-.core-team-grid .media-slot,
-  .core-team-grid-flexible .media-slot {
+.core-team-grid .media-slot {
     width:
       100%
       !important;
@@ -2810,8 +2581,7 @@ html:not(.dark)
       !important;
   }
 
-.core-team-grid .media-slot img,
-  .core-team-grid-flexible .media-slot img {
+.core-team-grid .media-slot img {
     width:
       100%
       !important;
@@ -3327,65 +3097,6 @@ html:not(.dark)
 
 /* GEAR */
 
-.vision-rotary {
-    position:
-      absolute
-      !important;
-
-    left:
-      50%
-      !important;
-
-    top:
-      50%
-      !important;
-
-    width:
-      210px
-      !important;
-
-    height:
-      210px
-      !important;
-
-    margin:
-      0
-      !important;
-
-    z-index:
-      1
-      !important;
-
-    transform:
-      translate(
-        -50%,
-        -50%
-      )
-      rotate(0deg)
-      !important;
-
-    transition:
-      transform
-      .65s
-      cubic-bezier(
-        .16,
-        1,
-        .3,
-        1
-      )
-      !important;
-  }
-
-.vision-rotary.mission {
-    transform:
-      translate(
-        -50%,
-        -50%
-      )
-      rotate(180deg)
-      !important;
-  }
-
 /* VISION / MISSION BUTTONS */
 
 .vision-selector button {
@@ -3462,15 +3173,7 @@ html:not(.dark)
    EXTRA SMALL PHONE
 ========================================================= */
 
-@media (max-width: 390px) {.vision-rotary {
-    width:
-      185px
-      !important;
-
-    height:
-      185px
-      !important;
-  }
+@media (max-width: 390px) {
 
 .vision-selector button {
     width:
@@ -4767,8 +4470,7 @@ article::after {
 /* ABOUT */
 
 .vision-machine-section,
-  .faculty-guidance,
-  .about-champions {
+  .faculty-guidance {
     padding-top:
       80px
       !important;
@@ -4836,7 +4538,6 @@ article::after {
   .home-events,
   .vision-machine-section,
   .faculty-guidance,
-  .about-champions,
   .core-team-section,
   .other-teams {
 
@@ -5059,8 +4760,7 @@ article::after {
       !important;
   }
 
-.faculty-guidance,
-  .about-champions {
+.faculty-guidance {
 
     padding-top:
       46px
@@ -5251,7 +4951,6 @@ article::after {
   .home-events,
   .vision-machine-section,
   .faculty-guidance,
-  .about-champions,
   .core-team-section,
   .other-teams {
 
@@ -5496,8 +5195,7 @@ padding: 0 !important;}
 
 .hero-college,
   .hero-identity,
-  .student-manifesto,
-  .hero-mobile-mesa-logo {
+  .student-manifesto {
     display:
       none
       !important;
@@ -5571,8 +5269,7 @@ padding: 0 !important;}
       !important;
   }
 
-.cinematic-media video,
-  .cinematic-video-main {
+.cinematic-media video {
     position:
       absolute
       !important;
@@ -5639,240 +5336,23 @@ padding: 0 !important;}
      DIRECTLY BELOW VIDEO
   ===================================================== */
 
-.hero-popup {
-    position:
-      relative
-      !important;
-
-    inset:
-      auto
-      !important;
-
-    left:
-      auto
-      !important;
-
-    right:
-      auto
-      !important;
-
-    top:
-      auto
-      !important;
-
-    bottom:
-      auto
-      !important;
-
-    order:
-      2
-      !important;
-
-    width:
-      100%
-      !important;
-
-    max-width:
-      none
-      !important;
-
-    margin:
-      0
-      !important;
-
-    padding:
-      0
-      !important;
-
-    transform:
-      none
-      !important;
-
-    border:
-      0
-      !important;
-
-    border-radius:
-      0
-      !important;
-
-    background:
-      rgba(
-        5,
-        9,
-        12,
-        0.96
-      )
-      !important;
-
-    box-shadow:
-      none
-      !important;
-
-    backdrop-filter:
-      none
-      !important;
-
-    cursor:
-      pointer;
-  }
-
-.hero-popup:hover {
-    transform:
-      none
-      !important;
-  }
-
 /* =====================================================
      TEACHERS' DAY ROW
   ===================================================== */
 
-.hero-popup-small {
-    width:
-      100%
-      !important;
-
-    min-height:
-      54px
-      !important;
-
-    padding:
-      0
-      18px
-      !important;
-
-    display:
-      grid
-      !important;
-
-    grid-template-columns:
-      auto
-      1fr
-      auto
-      !important;
-
-    align-items:
-      center
-      !important;
-
-    gap:
-      10px
-      !important;
-  }
-
 /* BELL */
-
-.hero-popup-small
-  > svg:first-child {
-    width:
-      17px
-      !important;
-
-    height:
-      17px
-      !important;
-
-    color:
-      #f2a900
-      !important;
-  }
 
 /* TEXT WRAPPER */
 
-.hero-popup-small div {
-    display:
-      flex
-      !important;
-
-    align-items:
-      center
-      !important;
-
-    gap:
-      8px
-      !important;
-  }
-
 /* TEACHERS' DAY */
-
-.hero-popup-small span {
-    color:
-      #f2a900
-      !important;
-
-    font-size:
-      10px
-      !important;
-
-    font-weight:
-      800
-      !important;
-
-    line-height:
-      1
-      !important;
-
-    white-space:
-      nowrap
-      !important;
-  }
 
 /* DATE */
 
-.hero-popup-small strong {
-    color:
-      #f5f3ed
-      !important;
-
-    font-size:
-      15px
-      !important;
-
-    font-weight:
-      900
-      !important;
-
-    line-height:
-      1
-      !important;
-
-    white-space:
-      nowrap
-      !important;
-  }
-
 /* RIGHT ARROW */
-
-.hero-popup-small
-  > svg:last-child {
-    width:
-      18px
-      !important;
-
-    height:
-      18px
-      !important;
-
-    color:
-      #f5f3ed
-      !important;
-  }
 
 /* =====================================================
      PHONE POPUP DOES NOT EXPAND
   ===================================================== */
-
-.hero-popup-expanded {
-    display:
-      none
-      !important;
-  }
-
-.hero-popup--open {
-    width:
-      100%
-      !important;
-  }
 
 /* =====================================================
      REMOVE DISCOVER MESA ON PHONE
@@ -6042,11 +5522,6 @@ padding: 0 !important;}
 .compact-event-tabs {
   scroll-margin-top:
     110px;
-}
-
-.hero-popup {
-  cursor:
-    pointer;
 }
 
 

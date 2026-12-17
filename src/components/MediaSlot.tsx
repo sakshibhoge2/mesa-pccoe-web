@@ -23,8 +23,8 @@ function MediaSlot({
   alt,
   label = "ADD PHOTO",
   className = "",
-  loading,
-  decoding,
+  loading = "lazy",
+  decoding = "async",
 }: Props) {
 
   const [

@@ -12,6 +12,9 @@ import {
 } from "react";
 
 
+const HERO_POSTER =
+  "https://res.cloudinary.com/dejkj4mzq/video/upload/so_2,q_auto:best/v1790491842/mesa-hero.jpg";
+
 const HERO_VIDEO =
   "https://res.cloudinary.com/dejkj4mzq/video/upload/v1790491842/mesa-hero.mp4";
 
@@ -137,6 +140,8 @@ function CinematicHero() {
 
             preload="metadata"
 
+            poster={HERO_POSTER}
+
             onError={() =>
               setVideoFailed(
                 true
@@ -144,6 +149,8 @@ function CinematicHero() {
             }
 
           >
+
+
 
             <source
 

@@ -34,6 +34,16 @@ function Home() {
   ] = useState(0);
 
 
+  /* Fetch every slide up front so it is ready when shown */
+  useEffect(() => {
+
+    homeStories.forEach((item) => {
+      new Image().src = item.image;
+    });
+
+  }, []);
+
+
   useEffect(() => {
 
     const timer =

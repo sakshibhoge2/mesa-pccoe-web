@@ -44,7 +44,7 @@ export const facultyMembers: FacultyMember[] = [
       "FACULTY INCHARGE — MESA",
 
     image:
-      "https://res.cloudinary.com/dejkj4mzq/image/upload/v1790509586/mesa-faculty.jpg",
+      "https://res.cloudinary.com/dejkj4mzq/image/upload/f_auto,q_auto:best/v1790509586/mesa-faculty.jpg",
 
     position: "50% 18%",
   },

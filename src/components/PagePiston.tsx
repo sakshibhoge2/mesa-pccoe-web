@@ -101,10 +101,10 @@ function PagePiston() {
 
 
       /*
-        Your video is 1.4 seconds.
+        The video is about 1 second.
 
-        We wait about 1350ms,
-        then change the page.
+        We change the page halfway,
+        while the video still covers it.
       */
 
       timerRef.current =
@@ -136,11 +136,11 @@ function PagePiston() {
                 );
 
               },
-              100
+              450
             );
 
           },
-          900
+          450
         );
 
     }

@@ -246,6 +246,8 @@ function Events() {
 
 
                       <img
+                        loading="lazy"
+                        decoding="async"
 
                         src={
 

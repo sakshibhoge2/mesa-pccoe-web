@@ -121,7 +121,7 @@ export default function LoadingScreen({
           background-color: #02070b;
 
           background-image:
-            url("/assets/backgrounds/dark-blueprint.jpg");
+            url("/assets/backgrounds/dark-blueprint.webp");
 
           background-size: cover;
           background-position: center;
@@ -153,7 +153,7 @@ export default function LoadingScreen({
           pointer-events: none;
 
           background-image:
-            url("/assets/backgrounds/dark-blueprint.jpg");
+            url("/assets/backgrounds/dark-blueprint.webp");
 
           background-size: cover;
           background-position: center;
@@ -1070,7 +1070,7 @@ export default function LoadingScreen({
         <div className="ls-video-wrap">
 
           <video
-            src="https://res.cloudinary.com/dejkj4mzq/video/upload/v1790512977/mesa-outro.mp4"
+            src="https://res.cloudinary.com/dejkj4mzq/video/upload/c_limit,w_720,q_auto:best,vc_h264/v1790512977/mesa-outro.mp4"
             autoPlay
             muted
             loop

@@ -168,7 +168,7 @@ export const events: MesaEvent[] = [
       "An exclusive interaction with a distinguished guest.",
 
     image:
-      "/assets/events/upcoming/upcoming-02.jpg",
+      "/assets/events/upcoming/upcoming-02.webp",
 
     status:
       "upcoming",
