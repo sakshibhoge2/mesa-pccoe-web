@@ -5912,3 +5912,18 @@ strong::after {
   }
 
 }
+/* =========================================================
+   MESA LOGO IN FLIGHT — moved by CinematicHero on scroll
+   ========================================================= */
+
+.mesa-logo-flyer {
+  position: fixed;
+  z-index: 60;
+  top: 0;
+  left: 0;
+  display: none;
+  height: auto;
+  transform-origin: top left;
+  pointer-events: none;
+  filter: drop-shadow(0 18px 35px rgba(0,0,0,.45));
+}
