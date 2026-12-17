@@ -48,8 +48,8 @@ const facultyRoles = [
 
 const facultyNames = [
   "Prof. Dr. P. A. Deshmukh",
-  "Prof. P. R. Kale",
-  "Assistant Prof. S. S. Shinde",
+  "Prof. Dr. P. R. Kale",
+  "Assistant Prof. Dr. S. S. Shinde",
 ];
 
 

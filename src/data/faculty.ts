@@ -38,7 +38,7 @@ export const facultyMembers: FacultyMember[] = [
   {
     id: "mesa-faculty",
 
-    name: "Mr. Shriyash S. Shinde",
+    name: "Dr. Shriyash S. Shinde",
 
     designation:
       "FACULTY INCHARGE — MESA",

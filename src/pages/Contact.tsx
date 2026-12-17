@@ -327,7 +327,7 @@ function Contact() {
           <div className="sponsor-qr">
 
             <MediaSlot
-              src="/assets/contacts/sponsor-qr.jpg"
+              src="/assets/contacts/sponsor-qr.png"
               alt="MESA Sponsorship QR"
               label="ADD SPONSOR QR"
             />
