@@ -344,12 +344,6 @@ body {
   height:
     145px;
 
-  padding:
-    6px;
-
-  overflow:
-    hidden;
-
   display:
     grid;
 
@@ -359,34 +353,8 @@ body {
   pointer-events:
     auto;
 
-  border:
-    1px solid
-    rgba(
-      242,
-      169,
-      0,
-      0.38
-    );
-
-  border-radius:
-    24px;
-
   background:
-    rgba(
-      255,
-      255,
-      255,
-      0.97
-    );
-
-  box-shadow:
-    0 18px 55px
-    rgba(
-      0,
-      0,
-      0,
-      0.28
-    );
+    transparent;
 
   opacity:
     1;
